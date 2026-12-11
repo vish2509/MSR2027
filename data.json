@@ -1,0 +1,986 @@
+{
+ "asof": "11 Dec 2026",
+ "reg": {
+  "msr": 962,
+  "msr26": 450,
+  "msr25": 624,
+  "goy": 244,
+  "goy26": 275,
+  "online": 26,
+  "vol": 814
+ },
+ "rev": {
+  "MSR": 7388500,
+  "GOY": 38780000,
+  "GOYOnline": 39000
+ },
+ "fee": {
+  "MSR": {
+   "Sindhu": 50000,
+   "Jhelum": 25000,
+   "Hemavati": 10000,
+   "Tunga": 5000,
+   "Bramhaputra": 2500,
+   "Godavari": 1000,
+   "Cauvery": 500
+  },
+  "GOY": {
+   "Madhyamaheshwar": 725000,
+   "Madhyamaheshwar - I": 725000,
+   "Kalpeshwar": 280000,
+   "Rudranath": 180000,
+   "Tungnath": 75000,
+   "Kedarnath": 25000
+  }
+ },
+ "cnt": {
+  "MSR": {
+   "Sindhu": 76,
+   "Jhelum": 38,
+   "Hemavati": 125,
+   "Tunga": 99,
+   "Bramhaputra": 215,
+   "Godavari": 303,
+   "Cauvery": 106
+  },
+  "GOY": {
+   "Madhyamaheshwar": 17,
+   "Madhyamaheshwar - I": 1,
+   "Kalpeshwar": 54,
+   "Rudranath": 32,
+   "Tungnath": 27,
+   "Kedarnath": 113
+  }
+ },
+ "cap": {
+  "Madhyamaheshwar": 104,
+  "Madhyamaheshwar - I": 1,
+  "Kalpeshwar": 300,
+  "Rudranath": 200,
+  "Tungnath": 240,
+  "Kedarnath": 1000
+ },
+ "online_est": {
+  "low": 354000,
+  "mid": 457500,
+  "high": 600000
+ },
+ "goy_ceiling": 239125000,
+ "msr26_final": 67600000,
+ "milestones": [
+  {
+   "month": "August",
+   "year": 2026,
+   "item": "completion of collecting all requirement from all team",
+   "days": -102
+  },
+  {
+   "month": "August",
+   "year": 2026,
+   "item": "MSR Decor finalize",
+   "days": null
+  },
+  {
+   "month": "October",
+   "year": 2026,
+   "item": "Finalization of all Dining Area",
+   "days": null
+  },
+  {
+   "month": "October",
+   "year": 2026,
+   "item": "Final Budget Submission",
+   "days": -41
+  },
+  {
+   "month": "October",
+   "year": 2026,
+   "item": "doing the detailed times for venue",
+   "days": -41
+  },
+  {
+   "month": "October",
+   "year": 2026,
+   "item": "Final Version MSR Layout 2027 including Pathways",
+   "days": -41
+  },
+  {
+   "month": "October",
+   "year": 2026,
+   "item": "Finalize Wrist Band designs",
+   "days": -41
+  },
+  {
+   "month": "October",
+   "year": 2026,
+   "item": "Outside Hotel Booking",
+   "days": null
+  },
+  {
+   "month": "November",
+   "year": null,
+   "item": "Govt Permissions to be initiated",
+   "days": null
+  },
+  {
+   "month": "November",
+   "year": 2026,
+   "item": "Final Digging Requirement",
+   "days": -11
+  },
+  {
+   "month": "November",
+   "year": null,
+   "item": "Vendorwise scope to be finalised and communicated",
+   "days": null
+  },
+  {
+   "month": "December",
+   "year": 2026,
+   "item": "Digital Marking in the Venue",
+   "days": 20
+  },
+  {
+   "month": "December",
+   "year": 2026,
+   "item": "Service Department Meeting once in 15 days",
+   "days": 20
+  },
+  {
+   "month": "December",
+   "year": 2026,
+   "item": "Email to all depts/GCs  & Regions for Complimentary Stay",
+   "days": 20
+  },
+  {
+   "month": "December",
+   "year": 2026,
+   "item": "Email to all depts/GCs for Complimentary seating pass",
+   "days": 20
+  },
+  {
+   "month": "December",
+   "year": 2026,
+   "item": "Construction of Sevadhar Shed starts",
+   "days": 20
+  },
+  {
+   "month": "December",
+   "year": 2026,
+   "item": "Sevadhars Arrival - Arrangement of stay & food, check-in",
+   "days": 20
+  },
+  {
+   "month": "January",
+   "year": 2027,
+   "item": "Venue Preparation begins",
+   "days": 51
+  },
+  {
+   "month": "January",
+   "year": 2027,
+   "item": "Wristband request mail",
+   "days": 51
+  },
+  {
+   "month": "January",
+   "year": 2027,
+   "item": "Service Department Meetings once a week",
+   "days": 51
+  },
+  {
+   "month": "February",
+   "year": 2027,
+   "item": "All Ishangas Meet (In Ashram)",
+   "days": 79
+  },
+  {
+   "month": "February",
+   "year": 2027,
+   "item": "Connect with Police and Local Authorities",
+   "days": 79
+  },
+  {
+   "month": "January",
+   "year": 2027,
+   "item": "Volunteers & Vendor Arrivals",
+   "days": 51
+  }
+ ],
+ "areas": [
+  {
+   "area": "Access Control",
+   "coord": "Shruti Vasant",
+   "pending": false
+  },
+  {
+   "area": "Accomadation",
+   "coord": "Srishti + Sharath Chandra",
+   "pending": false
+  },
+  {
+   "area": "Artistes Care (Yaksha + MSR)",
+   "coord": "Somen + Gaganesha",
+   "pending": false
+  },
+  {
+   "area": "Ashram dining (including Yaksha), Food Shifting",
+   "coord": "Pooja + Parvinder",
+   "pending": false
+  },
+  {
+   "area": "Bhiksha - Annadhanam",
+   "coord": "Allocated (name to be updated in sheet)",
+   "pending": false
+  },
+  {
+   "area": "MSR checkin",
+   "coord": "Girinandhni",
+   "pending": false
+  },
+  {
+   "area": "Dais & show flow",
+   "coord": "Abirami",
+   "pending": false
+  },
+  {
+   "area": "Dias Aesthetics (Outside Ashram)",
+   "coord": "Joyeeta + Rahul",
+   "pending": false
+  },
+  {
+   "area": "Data Collection",
+   "coord": "Sai",
+   "pending": false
+  },
+  {
+   "area": "Drinking water",
+   "coord": "TBD",
+   "pending": true
+  },
+  {
+   "area": "GOY or Inside Ashram - Aesthetics",
+   "coord": "Maa Saketa",
+   "pending": false
+  },
+  {
+   "area": "Grace of yoga - Online",
+   "coord": "Sagar",
+   "pending": false
+  },
+  {
+   "area": "Grace of yoga - Physical",
+   "coord": "Bhumisha + Jigna",
+   "pending": false
+  },
+  {
+   "area": "Grace of yoga promotions IPC on-ground promotions & Emedia",
+   "coord": "Trisha",
+   "pending": false
+  },
+  {
+   "area": "Guest Care",
+   "coord": "TBD",
+   "pending": true
+  },
+  {
+   "area": "Guiding, Reception, helpdesk",
+   "coord": "Maa Kashyapi + Ojaskara",
+   "pending": false
+  },
+  {
+   "area": "IPC IT",
+   "coord": "Rajesh Rajagopalan",
+   "pending": false
+  },
+  {
+   "area": "Issuing of passes and wrist Bands &Complimentary Seating Passes",
+   "coord": "Shruti Vasant",
+   "pending": false
+  },
+  {
+   "area": "Land",
+   "coord": "Swami Bhutamsha",
+   "pending": false
+  },
+  {
+   "area": "Maha Annadhanam",
+   "coord": "Durga + Swami Akampita",
+   "pending": false
+  },
+  {
+   "area": "Mass media promotions",
+   "coord": "Rishikesh",
+   "pending": false
+  },
+  {
+   "area": "Materials + MSR Chairs",
+   "coord": "Allocated (name to be updated in sheet)",
+   "pending": false
+  },
+  {
+   "area": "MSR Accounts",
+   "coord": "Swami Nandakara",
+   "pending": false
+  },
+  {
+   "area": "MSR IVR",
+   "coord": "Sadhya",
+   "pending": false
+  },
+  {
+   "area": "Parking",
+   "coord": "Ebin",
+   "pending": false
+  },
+  {
+   "area": "Participant support for all offerings - GoY and Seating Passes",
+   "coord": "Bhagyavati",
+   "pending": false
+  },
+  {
+   "area": "Police, Security & Spl Vols dining",
+   "coord": "Gnana  + Mahesh",
+   "pending": false
+  },
+  {
+   "area": "Police coordination",
+   "coord": "Swami Bhutamsha",
+   "pending": false
+  },
+  {
+   "area": "Ratham",
+   "coord": "Ragu  + Jayakumar",
+   "pending": false
+  },
+  {
+   "area": "Seating",
+   "coord": "Shanthi  + Swami Prajagara +Ashwini",
+   "pending": false
+  },
+  {
+   "area": "Security",
+   "coord": "Swami Prapana + Sailesh",
+   "pending": false
+  },
+  {
+   "area": "Sevadar Coordination",
+   "coord": "Sasank + Ananth",
+   "pending": false
+  },
+  {
+   "area": "Signages",
+   "coord": "Sw Paaraga + Uthayeshankar",
+   "pending": false
+  },
+  {
+   "area": "Stalls",
+   "coord": "Swami Rukma",
+   "pending": false
+  },
+  {
+   "area": "Stay Check In",
+   "coord": "Maa Chetana",
+   "pending": false
+  },
+  {
+   "area": "TN Publicity",
+   "coord": "Swami Paaraga",
+   "pending": false
+  },
+  {
+   "area": "Traffic",
+   "coord": "Sw Maduka + Boris",
+   "pending": false
+  },
+  {
+   "area": "Travel and Transport",
+   "coord": "Kumaran+Kavitha thiru",
+   "pending": false
+  },
+  {
+   "area": "Vendor / Crew care",
+   "coord": "Sw Udaaradhi + Swami Dakshari",
+   "pending": false
+  },
+  {
+   "area": "Venue Cleanliness",
+   "coord": "Maa Pranava",
+   "pending": false
+  },
+  {
+   "area": "Venue Preparation",
+   "coord": "Swami Tapomula + Sw Kaalya",
+   "pending": false
+  },
+  {
+   "area": "Volunteer Mobilisation",
+   "coord": "Arundhati + Bhagesha +Vinamra",
+   "pending": false
+  },
+  {
+   "area": "VP Coordination & Protocol",
+   "coord": "Maa Madhuchandra + Swami Nandakara",
+   "pending": false
+  },
+  {
+   "area": "VVIP/VIP Green Rooms/ Atithi/ Bhavani Lounges",
+   "coord": "Nachal + Sandeep+Ruchi",
+   "pending": false
+  },
+  {
+   "area": "Yaksha",
+   "coord": "Srigajani + Bhadra",
+   "pending": false
+  },
+  {
+   "area": "Adiyogi Maha Abhishekam",
+   "coord": "Radhika Haren",
+   "pending": false
+  }
+ ],
+ "pending_tracker": [
+  {
+   "area": "MSR Execution",
+   "item": "Stage Meeting - Rupin , Jitu, Upneet, Ashim, Anurag",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "MSR Execution",
+   "item": "Light Meeting - Anurag, Rupin/maa ekisha , Jitu, Upneet, ashim.",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "MSR Execution",
+   "item": "Set design - Rupin",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "MSR Execution",
+   "item": "Truss/ Scaffold - Jithu, Anurag, Ashim",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "MSR Execution",
+   "item": "Finalizing permanent Trenches pcr to dias -  MSR Team",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "Guiding, Reception, helpdesk",
+   "item": "Train all teams on theft awareness.",
+   "owner": "Maa Kashyapi"
+  },
+  {
+   "area": "Venue Preparation",
+   "item": "Increase lights, CCTV and police presence at Food Stalls, Annadhanam and Sarpavasal.",
+   "owner": "Maa Kashyapi"
+  },
+  {
+   "area": "Security",
+   "item": "Install prominent cameras near stall areas.",
+   "owner": "Maa Kashyapi"
+  },
+  {
+   "area": "Security",
+   "item": "Add mobile-theft awareness slides in Showflow.",
+   "owner": "Maa Kashyapi"
+  },
+  {
+   "area": "Security",
+   "item": "Provide wired phones at Sarpavasal and Malaivasal.",
+   "owner": "Maa Kashyapi"
+  },
+  {
+   "area": "Volunteer Mobilisation",
+   "item": "Create a dedicated 100-volunteer cleanliness team.",
+   "owner": "Arundhati Rajesh"
+  },
+  {
+   "area": "MSR Execution",
+   "item": "Place water tanks at Sarpavasal, C-Shop/Toll and VIP Parking.",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "MSR Execution",
+   "item": "* Evaluate Sevadhar sourcing/payment through vendors.",
+   "owner": "Meyyammai Ganesh"
+  },
+  {
+   "area": "MSR Backoffice",
+   "item": "Safety and legal meeting",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "Stay Check In",
+   "item": "Two additional trainees/volunteers for Sevadhar and vendor check-ins from 25 Jan onwards.",
+   "owner": "Arundhati Rajesh"
+  },
+  {
+   "area": "Access Control",
+   "item": "Vol tag should be given and worn at least 15 days prior",
+   "owner": "Arundhati Rajesh"
+  },
+  {
+   "area": "Dais & show flow",
+   "item": "Review LED position as it is blocking dias view for ganga",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "Ratham",
+   "item": "Ratham Landing page",
+   "owner": "Brij Kishore Mishra"
+  },
+  {
+   "area": "Venue Layout",
+   "item": "Sindhu Sutlej - B1 - 3000 - 500 people table chairs and 500 people should move around",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "Venue Layout",
+   "item": "Manas & Jhelum - B2: Across the road, table and chair to be placed like B1",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "Venue Layout",
+   "item": "Cables: Put all cables in a closed rack above ground/plaza",
+   "owner": "Swami Nati"
+  },
+  {
+   "area": "Venue Layout",
+   "item": "Pedestrian Entry: To be stopped at Neeli Mariamman Temple, forest area near Sarpavasal. Should start 7 days before. Call with Admin, Temple, Security, MSR Traffic, Parking Security",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "MSR Backoffice",
+   "item": "Raise HP request for two engineers for venue",
+   "owner": "Maa Sandhya"
+  },
+  {
+   "area": "Ashram dining (including Yaksha), Food Shifting",
+   "item": "Arabian tent along the wall & pipe shamiana - request to be given to venue team (infra requirements)",
+   "owner": "Swami Akampita"
+  },
+  {
+   "area": "Ashram dining (including Yaksha), Food Shifting",
+   "item": "German hanger requirements & view cutter for opp to nadhi to given",
+   "owner": "Swami Akampita"
+  },
+  {
+   "area": "Venue Preparation",
+   "item": "Kumaran Anna to give availability dates for APG Program managers for venue prep. Joyeeta to follow up.",
+   "owner": "Kumaran Karunamurthy"
+  },
+  {
+   "area": "MSR Execution",
+   "item": "Permissions: Sw Nati to speak to Dinesh regarding permissions",
+   "owner": "Swami Nati"
+  },
+  {
+   "area": "Venue Preparation",
+   "item": "Construction Meeting: meeting with Construction, Traffic, Parking listing down requirements including the items above",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "Venue Layout",
+   "item": "Next version of layout to be ready",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "Venue Preparation",
+   "item": "Start preliminary works and a couple of sheds marking (mid-Dec). Rest to start from 2nd week of Jan once Ishangas are onboarded",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "VOLUNTEER COORDINATION",
+   "item": "Arundhati to create timeline for calls with regional and area coordinators",
+   "owner": "Arundhati Rajesh"
+  },
+  {
+   "area": "Venue Preparation",
+   "item": "Final digging requirement",
+   "owner": "Sameer Hegde"
+  },
+  {
+   "area": "Seating",
+   "item": "Check with Swami Nati regarding volunteer tag to be provided to all the volunteers.",
+   "owner": "Meyyammai Ganesh"
+  },
+  {
+   "area": "VOLUNTEER COORDINATION",
+   "item": "Raise volunteer tags for all volunteers with Swaminathi",
+   "owner": "Meyyammai Ganesh"
+  },
+  {
+   "area": "SEATING",
+   "item": "Fix three calls: SGO and SMA together, Swaminathi, and a B1/B2/B3 layout call with Sameer",
+   "owner": "Shubham and Komal"
+  },
+  {
+   "area": "VOLUNTEER COORDINATION",
+   "item": "Freeze seating volunteer allocation a month ahead, and form groups of about 20 with coordinators",
+   "owner": ""
+  },
+  {
+   "area": "SEATING",
+   "item": "Coordinate chair supply directly with the three vendors; vendor details will be given to him",
+   "owner": "Swami Prajagara"
+  },
+  {
+   "area": "VOLUNTEER COORDINATION",
+   "item": "Provide one dedicated person to support seating by calling regions",
+   "owner": ""
+  },
+  {
+   "area": "IT",
+   "item": "Keep the attendance app stable with many users logged in",
+   "owner": ""
+  },
+  {
+   "area": "VOLUNTEER COORDINATION",
+   "item": "Confirm requirements and budget submission",
+   "owner": ""
+  }
+ ],
+ "overdue_area_tasks": 251,
+ "area_tasks": 461,
+ "requirements": [],
+ "budget": [],
+ "escalations": [
+  {
+   "title": "Areas have not submitted requirements",
+   "detail": "16 areas not filled and 14 partly filled (Sahayaka 2027). Weakest: Volunteers, Transport, Furniture.",
+   "late": null
+  },
+  {
+   "title": "2 coordinators still pending – Guest Care and Drinking Water",
+   "detail": "Ishanga allocation incomplete for these two areas.",
+   "late": null
+  },
+  {
+   "title": "Collection of requirements from all teams is still pending",
+   "detail": "Milestone “completion of collecting all requirement from all teams” is open.",
+   "late": 102
+  },
+  {
+   "title": "Final budget submission not done",
+   "detail": "Milestone “Final Budget Submission” is open.",
+   "late": 41
+  },
+  {
+   "title": "Venue layout not released",
+   "detail": "Final MSR layout 2027 including pathways is not yet released.",
+   "late": 41
+  },
+  {
+   "title": "GC / production vendors – final costing still to be decided",
+   "detail": "Vendor-wise scope and costing are open.",
+   "late": null
+  },
+  {
+   "title": "Digging requirements and timelines pending",
+   "detail": "Milestone “Final Digging Requirement” is open.",
+   "late": 11
+  },
+  {
+   "title": "Jithu – role and payment finalization",
+   "detail": "Role to be confirmed and payment to be finalized.",
+   "late": null
+  }
+ ],
+ "proj": {
+  "ly": {
+   "src": [
+    [
+     "Maha Annadhanam",
+     250000000,
+     335000000
+    ],
+    [
+     "MSR seating pass",
+     73000000,
+     67500000
+    ],
+    [
+     "Sponsorship",
+     63000000,
+     67400000
+    ],
+    [
+     "GOY in person",
+     157000000,
+     183000000
+    ],
+    [
+     "GOY online",
+     21000000,
+     42000000
+    ]
+   ],
+   "tot": [
+    564000000,
+    695000000
+   ]
+  },
+  "msr": {
+   "r94_26": 3630500,
+   "r94_27": 7388500,
+   "final26": 67600000,
+   "final25": 73000000,
+   "sc": [
+    [
+     "Conservative (ends 1.25× 2026)",
+     84500000
+    ],
+    [
+     "Base (ends 1.6× 2026)",
+     108200000
+    ],
+    [
+     "Pace holds (2.0× 2026)",
+     137600000
+    ]
+   ]
+  },
+  "goy": {
+   "r_26": 23790000,
+   "r_27": 38780000,
+   "final26": 183000000,
+   "cap": 239125000,
+   "sc": [
+    [
+     "Conservative (flat on 2026)",
+     183000000
+    ],
+    [
+     "Base (halfway to full house)",
+     211000000
+    ],
+    [
+     "Sell-out ceiling",
+     239125000
+    ]
+   ]
+  },
+  "onl": {
+   "final26": 42000000,
+   "sc": [
+    [
+     "Same pace",
+     354000
+    ],
+    [
+     "+5% / week",
+     457500
+    ],
+    [
+     "+10% / week",
+     600000
+    ]
+   ]
+  }
+ },
+ "reqs": {
+  "source": "Sahayaka 2027 · Requirements · Submission Status",
+  "asof": "11 Dec 2026",
+  "areas": 48,
+  "filled": 18,
+  "partial": 14,
+  "notfilled": 16,
+  "na": 9,
+  "newthis": 18,
+  "types": [
+   [
+    "Materials",
+    29,
+    12
+   ],
+   [
+    "Transport",
+    24,
+    17
+   ],
+   [
+    "Volunteers",
+    19,
+    19
+   ],
+   [
+    "Sevadhars",
+    14,
+    13
+   ],
+   [
+    "Furniture",
+    14,
+    16
+   ],
+   [
+    "Infrastructure",
+    10,
+    6
+   ],
+   [
+    "Signages",
+    1,
+    null
+   ],
+   [
+    "Cycles",
+    0,
+    null
+   ]
+  ]
+ },
+ "event": "2027-03-06",
+ "detail": {
+  "curve": [
+   [
+    124,
+    null,
+    243,
+    471
+   ],
+   [
+    122,
+    null,
+    246,
+    477
+   ],
+   [
+    120,
+    null,
+    254,
+    499
+   ],
+   [
+    116,
+    null,
+    266,
+    519
+   ],
+   [
+    114,
+    350,
+    291,
+    600
+   ],
+   [
+    110,
+    386,
+    310,
+    657
+   ],
+   [
+    108,
+    414,
+    315,
+    670
+   ],
+   [
+    102,
+    469,
+    386,
+    786
+   ],
+   [
+    94,
+    624,
+    450,
+    962
+   ]
+  ],
+  "cat": [
+   [
+    "Godavari",
+    82,
+    303
+   ],
+   [
+    "Bramhaputra",
+    96,
+    215
+   ],
+   [
+    "Hemavati",
+    96,
+    125
+   ],
+   [
+    "Tunga",
+    75,
+    99
+   ],
+   [
+    "Cauvery",
+    47,
+    106
+   ],
+   [
+    "Sindhu",
+    24,
+    76
+   ],
+   [
+    "Jhelum",
+    30,
+    38
+   ]
+  ],
+  "goy": [
+   [
+    "Madhyamaheshwar",
+    0,
+    17,
+    104
+   ],
+   [
+    "Madhyamaheshwar - I",
+    0,
+    1,
+    1
+   ],
+   [
+    "Kalpeshwar",
+    33,
+    54,
+    300
+   ],
+   [
+    "Rudranath",
+    40,
+    32,
+    200
+   ],
+   [
+    "Tungnath",
+    46,
+    27,
+    240
+   ],
+   [
+    "Kedarnath",
+    156,
+    113,
+    1000
+   ]
+  ],
+  "online": [
+   [
+    "25 Nov",
+    101,
+    4
+   ],
+   [
+    "02 Dec",
+    94,
+    6
+   ],
+   [
+    "10 Dec",
+    86,
+    26
+   ]
+  ]
+ },
+ "updated_at": "2026-12-11T07:40:00Z"
+}

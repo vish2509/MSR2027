@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>MSR 2027 · Execution</title>
+<style>
+:root{color-scheme:dark;--bg:#0a0d16;--card:#131827;--card2:#171d30;--line:#222b40;--ink:#eef0f6;--mute:#8d97b0;--gold:#e8c987;--green:#6ee7a8;--red:#ff8585;--amb:#ffc46b;--blue:#7aa7ff;--vio:#b79bff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(1200px 500px at 80% -10%,#1a2140 0,transparent 60%),var(--bg);color:var(--ink);font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:22px 16px 70px}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}h1{font-size:26px;margin:0;letter-spacing:.2px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.18em;text-transform:uppercase}.sub{color:var(--mute);font-size:13px}
+.tabs{display:flex;gap:6px;margin:16px 0 0;overflow-x:auto;position:sticky;top:0;padding:10px 0;background:linear-gradient(var(--bg) 70%,transparent);z-index:5}
+.tabs a{white-space:nowrap;color:var(--mute);text-decoration:none;font-size:13px;padding:7px 13px;border:1px solid var(--line);border-radius:20px;background:var(--card)}.tabs a:hover,.tabs a.on{color:#1a1405;background:var(--gold);border-color:var(--gold)}
+h2{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:34px 0 12px;display:flex;align-items:center;gap:10px;scroll-margin-top:60px}h2:after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:16px;padding:16px}
+.big{font-size:30px;font-weight:750;line-height:1.1}.lbl{color:var(--mute);font-size:12.5px;margin-top:4px}.good{color:var(--green)}.bad{color:var(--red)}.gold{color:var(--gold)}.amb{color:var(--amb)}
+.ring{display:flex;gap:14px;align-items:center}.ring svg{flex:none}.ring .t{font-size:13px;color:var(--mute)}
+.pill{display:inline-block;font-size:11px;padding:2px 9px;border-radius:20px;border:1px solid currentColor;white-space:nowrap}
+.bar{height:10px;border-radius:6px;background:#1c2438;overflow:hidden;display:flex}.bar i{display:block;height:100%}
+.seg{display:flex;height:16px;border-radius:8px;overflow:hidden;margin:10px 0 8px}.seg i{display:block}.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--mute)}.leg b{color:var(--ink)}.dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:6px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--mute);font-size:12px;font-weight:600}td.n,th.n{text-align:right;white-space:nowrap}tr:last-child td{border:0}
+.tl{position:relative;padding-left:20px}.tl:before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line)}.tl .it{position:relative;padding:8px 0}.tl .it:before{content:"";position:absolute;left:-19px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--amb);box-shadow:0 0 0 3px var(--bg)}.tl .it.late:before{background:var(--red)}
+.tl .m{font-size:11.5px;color:var(--mute)}
+.flag{display:flex;gap:12px;padding:12px 14px;border-radius:12px;background:#1a1620;border:1px solid #3a2530;margin-bottom:8px}.flag.w{background:#1d1a14;border-color:#3d3320}.flag .ic{width:8px;border-radius:4px;background:var(--red);flex:none}.flag.w .ic{background:var(--amb)}.flag b{display:block}.flag span{color:var(--mute);font-size:13px}
+.areas{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}.ar{padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.ar b{display:block;font-size:13px}.ar span{font-size:12.5px;color:var(--mute)}.ar.tbd{border-color:#5a2a30;background:#1d1519}.ar.tbd span{color:var(--red)}
+.empty{color:var(--mute);font-style:italic;padding:6px 0}.note{color:var(--mute);font-size:12.5px;margin-top:10px}code{background:#1c2438;padding:1px 6px;border-radius:5px}
+.back{color:var(--blue);text-decoration:none;font-size:13px}
+
+.cd{display:flex;align-items:center;gap:14px;margin:14px 0 0;padding:14px 18px;border:1px solid #5b4817;border-radius:16px;background:linear-gradient(90deg,#2a2210,#171d30)}.cd b{font-size:38px;line-height:1;color:var(--gold)}.cd span{color:var(--mute);font-size:13px}.cd .pr{flex:1;height:6px;background:#1c2438;border-radius:4px;overflow:hidden}.cd .pr i{display:block;height:100%;background:var(--gold)}
+.sec{display:none}.sec.on{display:block}.yoy{font-size:12px;color:var(--mute)}.hd{font-size:12px;color:var(--mute);margin:18px 0 6px;text-transform:uppercase;letter-spacing:.1em}
+</style></head><body><div class="wrap">
+<div class="top"><div><div class="eyebrow">Mahashivratri 2027</div><h1>Execution dashboard</h1><div class="sub">Last updated <span id="asof"></span> · refreshed daily</div></div><div><a class="back" href="/leadership">← Programs &amp; revenue</a> &nbsp; <a class="back" href="/leadership/logout">Sign out</a></div></div>
+<div id="cd"></div>
+<div class="tabs"><a href="#over" data-t="over">Overall</a><a href="#reg" data-t="reg">Registration</a><a href="#funds" data-t="funds">Funds projection</a><a href="#act" data-t="act">Pending actions</a><a href="#esc" data-t="esc">Escalations</a></div>
+<div id="m"></div></div>
+<script>
+(async()=>{
+try{
+const D=await (await fetch('data.json?v='+Date.now(),{cache:'no-store'})).json(),f=n=>n.toLocaleString('en-IN'),E=s=>String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const inr=n=>n>=1e7?'₹'+(n/1e7).toFixed(2)+' cr':n>=1e5?'₹'+(n/1e5).toFixed(1)+' lakh':'₹'+f(n);
+const pc=(a,b)=>b?((a-b)/b*100).toFixed(1).replace(/^(?=\d)/,'+')+'%':'new';
+const cls=(a,b)=>a>=b?'good':'bad';
+{const u=new Date(D.updated_at);document.getElementById('asof').textContent=u.toLocaleString('en-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true})+' IST';}
+const ev=new Date(D.event+'T00:00:00'),now=new Date(),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const left=Math.max(0,Math.round((ev-t0)/864e5)),span=Math.round((ev-new Date('2026-05-09T00:00:00'))/864e5);
+document.getElementById('cd').innerHTML=`<div class="cd"><b>${left}</b><div style="flex:1"><div>days to Mahashivratri · ${ev.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}</div><div class="pr" style="margin-top:8px"><i style="width:${Math.min(100,(1-left/span)*100)}%"></i></div></div></div>`;
+const ring=(v,max,col,big,lbl,sub)=>{const R=34,C=2*Math.PI*R,p=Math.min(1,v/max);return `<div class="card ring"><svg width="86" height="86" viewBox="0 0 86 86"><circle cx="43" cy="43" r="${R}" fill="none" stroke="#1c2438" stroke-width="9"/><circle cx="43" cy="43" r="${R}" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C*p} ${C}" transform="rotate(-90 43 43)"/><text x="43" y="48" text-anchor="middle" fill="#eef0f6" font-size="15" font-weight="700">${Math.round(p*100)}%</text></svg><div><div class="big">${big}</div><div class="lbl">${lbl}</div><div class="t">${sub}</div></div></div>`};
+const empty=t=>`<div class="empty">${t}</div>`;
+const r=D.reg,Q=D.reqs,P=D.proj,X=D.detail,tot=D.rev.MSR+D.rev.GOY+D.rev.GOYOnline;
+const mil=D.milestones,late=mil.filter(x=>x.days!=null&&x.days<0).sort((a,b)=>a.days-b.days);
+const isP=a=>a.pending!==undefined?a.pending:(!a.coord||/^tbd$/i.test(a.coord));const tbd=D.areas.filter(isP);
+const sum3=i=>P.msr.sc[i][1]+P.goy.sc[i][1]+P.onl.sc[i][1];
+const ly3=P.ly.src[1][2]+P.ly.src[3][2]+P.ly.src[4][2];
+const trk=D.pending_tracker,S={};
+const bar=(v,max,c)=>`<div class="bar"><i style="width:${Math.min(100,v/max*100)}%;background:${c}"></i></div>`;
+/* OVERALL – overview only */
+S.over=`<h2>Overview</h2><div class="grid">
+<div class="card"><div class="lbl">Registrations</div><div class="big gold">${f(r.msr+r.goy+r.online)}</div><div class="lbl">MSR <span class="${cls(r.msr,r.msr26)}">${pc(r.msr,r.msr26)}</span> · GOY <span class="${cls(r.goy,r.goy26)}">${pc(r.goy,r.goy26)}</span> vs last year</div></div>
+<div class="card"><div class="lbl">Funds raised</div><div class="big gold">${inr(tot)}</div><div class="lbl">projected finish ${inr(sum3(0))} – ${inr(sum3(2))} vs ${inr(ly3)} last year</div></div>
+<div class="card"><div class="lbl">Pending</div><div class="big amb">${trk.length+late.length}</div><div class="lbl">${trk.length} actions · ${late.length} late milestones</div></div>
+<div class="card"><div class="lbl">Need escalation</div><div class="big bad">${Q.notfilled+tbd.length}</div><div class="lbl">${Q.notfilled} areas without requirements · ${tbd.length} unallocated</div></div></div>
+<div class="grid" style="margin-top:12px"><div class="card"><div class="lbl">Requirements submitted</div><div class="seg"><i style="width:${Q.filled/Q.areas*100}%;background:var(--green)"></i><i style="width:${Q.partial/Q.areas*100}%;background:var(--amb)"></i><i style="width:${Q.notfilled/Q.areas*100}%;background:var(--red)"></i></div><div class="leg"><span>Filled <b>${Q.filled}</b></span><span>Partial <b>${Q.partial}</b></span><span>Not filled <b>${Q.notfilled}</b></span></div></div>
+<div class="card"><div class="lbl">Ishanga allocation</div><div class="big">${D.areas.length-tbd.length}<span class="sub"> / ${D.areas.length}</span></div><div class="lbl">pending: ${tbd.map(a=>E(a.area)).join(', ')||'none'}</div></div></div>
+<div class="note">Open the other tabs for details and last-year comparisons.</div>`;
+/* REGISTRATION – detail */
+const cr=X.curve;
+S.reg=`<h2>Registration · ${left} days to go</h2><div class="grid">
+${ring(r.msr,r.msr26*2.4,'var(--gold)',f(r.msr),'MSR seating pass','<span class="good">'+pc(r.msr,r.msr26)+'</span> vs '+r.msr26+' at 94 days in 2026 · 624 in 2025')}
+${ring(r.goy,1845,'var(--vio)',f(r.goy),'GOY in person','<span class="bad">'+pc(r.goy,r.goy26)+'</span> vs '+r.goy26+' in 2026 · 13% of 1,845 seats')}
+${ring(r.online,400,'var(--blue)',f(r.online),'GOY online','projected 236–400 by MSR')}
+<div class="card"><div class="big gold">${f(r.vol)}</div><div class="lbl">Volunteers confirmed</div><div class="t sub">no seat limit</div></div></div>
+<div class="hd">MSR seating pass – same point in each year</div><div class="card"><table><tr><th>Days before<th class="n">2025<th class="n">2026<th class="n">2027<th class="n">vs 2026</tr>${cr.slice().reverse().map(x=>`<tr><td>${x[0]} days<td class="n">${x[1]??'–'}<td class="n">${x[2]}<td class="n"><b>${x[3]}</b><td class="n ${cls(x[3],x[2])}">${pc(x[3],x[2])}</tr>`).join('')}</table><div class="note">2027 has led 2026 by about 2× throughout, and the gap is widening.</div></div>
+<div class="hd">MSR by category (94 days)</div><div class="card"><table><tr><th>Category<th class="n">2026<th class="n">2027<th class="n">Change<th class="n"></tr>${X.cat.map(x=>`<tr><td>${x[0]}<td class="n">${x[1]}<td class="n"><b>${x[2]}</b><td class="n ${cls(x[2],x[1])}">${pc(x[2],x[1])}<td class="n" style="width:90px">${bar(x[2],303,'var(--gold)')}</tr>`).join('')}</table></div>
+<div class="hd">GOY in person by category (87 days)</div><div class="card"><table><tr><th>Category<th class="n">2026<th class="n">2027<th class="n">Change<th class="n">Seats filled</tr>${X.goy.map(x=>`<tr><td>${x[0]}<td class="n">${x[1]}<td class="n"><b>${x[2]}</b><td class="n ${cls(x[2],x[1])}">${x[1]?pc(x[2],x[1]):'new'}<td class="n">${(x[2]/x[3]*100).toFixed(0)}% of ${f(x[3])}</tr>`).join('')}<tr><td><b>Total</b><td class="n">275<td class="n"><b>244</b><td class="n bad">−11.3%<td class="n">13% of 1,845</tr></table></div>
+<div class="hd">GOY online</div><div class="card"><table><tr><th>Date<th class="n">Days before<th class="n">Registered</tr>${X.online.map(x=>`<tr><td>${x[0]}<td class="n">${x[1]}<td class="n">${x[2]}</tr>`).join('')}</table><div class="note">Projected by MSR: 236 (same pace) · 305 (+5%/week) · 400 (+10%/week).</div></div>`;
+/* FUNDS */
+const m=D.rev.MSR,g=D.rev.GOY,o=D.rev.GOYOnline,mx=Math.max(...P.ly.src.map(x=>Math.max(x[1],x[2])));
+S.funds=`<h2>Funds raised &amp; projection · ${left} days to go</h2><div class="card"><div class="lbl">Raised to date (registrations × fee)</div><div class="big gold">${inr(tot)}</div>
+<div class="seg"><i style="width:${g/tot*100}%;background:var(--vio)"></i><i style="width:${m/tot*100}%;background:var(--gold)"></i><i style="width:${Math.max(.5,o/tot*100)}%;background:var(--blue)"></i></div>
+<div class="leg"><span><i class="dot" style="background:var(--vio)"></i>GOY in person <b>${inr(g)}</b></span><span><i class="dot" style="background:var(--gold)"></i>MSR seating <b>${inr(m)}</b></span><span><i class="dot" style="background:var(--blue)"></i>GOY online <b>${inr(o)}</b></span></div></div>
+<div class="hd">Same point last year</div><div class="card"><table><tr><th>Source<th class="n">2026 at same point<th class="n">2027 now<th class="n">Last year's final</tr>
+<tr><td>MSR seating pass<td class="n">${inr(P.msr.r94_26)}<td class="n"><b>${inr(m)}</b><td class="n">${inr(P.msr.final26)}</tr>
+<tr><td>GOY in person<td class="n">${inr(P.goy.r_26)}<td class="n"><b>${inr(g)}</b><td class="n">${inr(P.goy.final26)}</tr>
+<tr><td>GOY online<td class="n">–<td class="n"><b>${inr(o)}</b><td class="n">${inr(P.onl.final26)}</tr></table><div class="note">2026 same-point values apply today's fees to 2026 counts (indicative).</div></div>
+<div class="hd">Projected finish</div><div class="card"><table><tr><th>Scenario<th class="n">MSR seating<th class="n">GOY in person<th class="n">GOY online<th class="n">Total<th class="n">vs 2026 (${inr(ly3)})</tr>
+${[0,1,2].map(i=>`<tr><td>${['Conservative','Base','Best case'][i]}<td class="n">${inr(P.msr.sc[i][1])}<td class="n">${inr(P.goy.sc[i][1])}<td class="n">${inr(P.onl.sc[i][1])}<td class="n"><b>${inr(sum3(i))}</b><td class="n ${cls(sum3(i),ly3)}">${pc(sum3(i),ly3)}</tr>`).join('')}</table>
+<div class="note">Assumptions: how far the seating-pass lead narrows (1.25× / 1.6× / 2.0× of 2026), GOY in person flat / halfway / sold out, and three online growth cases. GOY online is ${inr(o)} against ${inr(P.onl.final26)} last year – confirm how it is counted.</div></div>
+<div class="hd">Last year's income by source</div><div class="card">${P.ly.src.map(x=>`<div style="margin:9px 0"><div style="display:flex;justify-content:space-between;font-size:13px"><span>${x[0]}</span><span><b>${inr(x[2])}</b> <span class="sub">2026 · ${inr(x[1])} in 2025 · <span class="${cls(x[2],x[1])}">${pc(x[2],x[1])}</span></span></span></div><div class="bar" style="margin-top:4px"><i style="width:${x[2]/mx*100}%;background:var(--gold)"></i></div><div class="bar" style="margin-top:3px;opacity:.5"><i style="width:${x[1]/mx*100}%;background:var(--mute)"></i></div></div>`).join('')}<div class="leg"><span><i class="dot" style="background:var(--gold)"></i>2026</span><span><i class="dot" style="background:var(--mute)"></i>2025</span><span>Total ${inr(P.ly.tot[1])} vs ${inr(P.ly.tot[0])}</span></div></div>`;
+/* ACTIONS */
+const by={};trk.forEach(x=>{const k=x.owner||'Unassigned';(by[k]=by[k]||[]).push(x)});
+S.act=`<h2>Pending action items · ${left} days to go</h2><div class="grid" style="margin-bottom:12px"><div class="card"><div class="big amb">${trk.length}</div><div class="lbl">open meeting actions</div></div><div class="card"><div class="big">${mil.length}</div><div class="lbl">pending milestones</div></div><div class="card"><div class="big bad">${late.length}</div><div class="lbl">past their date</div></div></div>
+<div class="hd">Monthly milestones</div><div class="card tl">${mil.map(x=>`<div class="it ${x.days!=null&&x.days<0?'late':''}"><div class="m">${E(x.month+(x.year?' '+x.year:''))} · ${x.days==null?'no countdown':x.days<0?(-x.days)+' days late':x.days+' days left'}</div>${E(x.item)}</div>`).join('')}</div>
+<div class="hd">Open meeting actions by owner</div><div class="card">${Object.entries(by).sort((a,b)=>b[1].length-a[1].length).map(([o,v])=>`<div style="margin:12px 0 4px"><b>${E(o)}</b> <span class="pill" style="color:var(--amb)">${v.length}</span></div>${v.map(x=>`<div class="sub" style="padding:2px 0 2px 10px;border-left:2px solid var(--line)">${E(x.item)}${x.area?' · '+E(x.area):''}</div>`).join('')}`).join('')}</div>
+<div class="note">Last year's completion pace for these items was not recorded in the sheets, so no comparison is shown here.</div>`;
+/* ESCALATIONS */
+const esc=D.escalations||[];
+S.esc=`<h2>Escalations &amp; support needed · ${left} days to go</h2>${esc.map((x,i)=>`<div class="flag"><div class="ic"></div><div style="flex:1"><b>${i+1}. ${E(x.title)}</b><span>${E(x.detail||'')}</span></div>${x.late?`<span class="pill" style="color:var(--red);align-self:flex-start">${x.late} days late</span>`:''}</div>`).join('')||empty('Nothing logged.')}<div class="hd">Also watching</div><div class="flag w"><div class="ic"></div><div><b>GOY in person ${pc(r.goy,r.goy26)} vs last year</b><span>Kedarnath −43, Tungnath −19, Rudranath −8 at the same point.</span></div></div><div class="flag w"><div class="ic"></div><div><b>GOY online far behind last year</b><span>${inr(o)} now vs ${inr(P.onl.final26)} final in 2026 (check counting).</span></div></div><div class="note">Edit the list in <code>escalations</code> (title, detail, late) in data/leadership/ops.json.</div>`;
+const M=document.getElementById('m');
+function go(){const t=(location.hash||'#over').slice(1);const k=S[t]?t:'over';M.innerHTML=S[k];document.querySelectorAll('.tabs a').forEach(a=>a.classList.toggle('on',a.dataset.t==k));window.scrollTo(0,0)}
+addEventListener('hashchange',go);go();
+
+}catch(e){document.getElementById('m').innerHTML='<div class="card">Could not load data.json – '+e.message+'</div>'}
+})();
+</script></body></html>
