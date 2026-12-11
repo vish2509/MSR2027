@@ -662,6 +662,11 @@
    "late": 102
   },
   {
+   "title": "6 areas have not submitted their budget",
+   "detail": "Check-in, Complimentary (passes), Delhi and UP region, Karnataka region, Vendor care, Video publications",
+   "late": null
+  },
+  {
    "title": "Final budget submission not done",
    "detail": "Milestone “Final Budget Submission” is open.",
    "late": 41
@@ -982,5 +987,13 @@
    ]
   ]
  },
- "updated_at": "2026-12-11T07:40:00Z"
+ "updated_at": "2026-12-11T07:40:00Z",
+ "budget_pending": [
+  "Check-in",
+  "Complimentary (passes)",
+  "Delhi and UP region",
+  "Karnataka region",
+  "Vendor care",
+  "Video publications"
+ ]
 }
