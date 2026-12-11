@@ -55,7 +55,7 @@ S.over=`<h2>Overview</h2><div class="grid">
 <div class="card"><div class="lbl">Pending</div><div class="big amb">${trk.length+late.length}</div><div class="lbl">${trk.length} actions · ${late.length} late milestones</div></div>
 <div class="card"><div class="lbl">Need escalation</div><div class="big bad">${Q.notfilled+tbd.length}</div><div class="lbl">${Q.notfilled} areas without requirements · ${tbd.length} unallocated</div></div></div>
 <div class="grid" style="margin-top:12px"><div class="card"><div class="lbl">Requirements submitted</div><div class="seg"><i style="width:${Q.filled/Q.areas*100}%;background:var(--green)"></i><i style="width:${Q.partial/Q.areas*100}%;background:var(--amb)"></i><i style="width:${Q.notfilled/Q.areas*100}%;background:var(--red)"></i></div><div class="leg"><span>Filled <b>${Q.filled}</b></span><span>Partial <b>${Q.partial}</b></span><span>Not filled <b>${Q.notfilled}</b></span></div></div>
-<div class="card"><div class="lbl">Ishanga allocation</div><div class="big">${D.areas.length-tbd.length}<span class="sub"> / ${D.areas.length}</span></div><div class="lbl">pending: ${tbd.map(a=>E(a.area)).join(', ')||'none'}</div></div><div class="card"><div class="lbl">Budget</div><div class="big bad">${(D.budget_pending||[]).length}<span class="sub"> areas not submitted</span></div><div class="lbl">${(D.budget_pending||[]).map(E).join(' · ')}</div></div></div>
+<div class="card"><div class="lbl">Ishanga allocation</div><div class="big">${D.areas.length-tbd.length}<span class="sub"> / ${D.areas.length}</span></div><div class="lbl">pending: ${tbd.map(a=>E(a.area)).join(', ')||'none'}</div></div></div>
 <div class="note">Open the other tabs for details and last-year comparisons.</div>`;
 /* REGISTRATION – detail */
 const cr=X.curve;
