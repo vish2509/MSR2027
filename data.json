@@ -1,18 +1,18 @@
 {
- "asof": "11 Dec 2026",
+ "asof": "28 Dec 2026",
  "reg": {
-  "msr": 962,
-  "msr26": 450,
-  "msr25": 624,
-  "goy": 244,
-  "goy26": 275,
-  "online": 26,
+  "msr": 1653,
+  "msr26": 1265,
+  "msr25": 2312,
+  "goy": 402,
+  "goy26": 328,
+  "online": 51,
   "vol": 814
  },
  "rev": {
-  "MSR": 7388500,
-  "GOY": 38780000,
-  "GOYOnline": 39000
+  "MSR": 11432000,
+  "GOY": 56640000,
+  "GOYOnline": 76500
  },
  "fee": {
   "MSR": {
@@ -35,21 +35,21 @@
  },
  "cnt": {
   "MSR": {
-   "Sindhu": 76,
-   "Jhelum": 38,
-   "Hemavati": 125,
-   "Tunga": 99,
-   "Bramhaputra": 215,
-   "Godavari": 303,
-   "Cauvery": 106
+   "Sindhu": 114,
+   "Jhelum": 47,
+   "Hemavati": 192,
+   "Tunga": 199,
+   "Bramhaputra": 420,
+   "Godavari": 503,
+   "Cauvery": 178
   },
   "GOY": {
-   "Madhyamaheshwar": 17,
+   "Madhyamaheshwar": 23,
    "Madhyamaheshwar - I": 1,
-   "Kalpeshwar": 54,
-   "Rudranath": 32,
-   "Tungnath": 27,
-   "Kedarnath": 113
+   "Kalpeshwar": 71,
+   "Rudranath": 57,
+   "Tungnath": 57,
+   "Kedarnath": 193
   }
  },
  "cap": {
@@ -995,5 +995,5 @@
   "Vendor care",
   "Video publications"
  ],
- "updated_at": "2026-12-27T09:13:21Z"
+ "updated_at": "2026-12-28T06:40:28Z"
 }
